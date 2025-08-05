@@ -1,0 +1,26 @@
+spring:
+  application:
+    name: Dipractice
+  profiles:
+    active: prod
+---
+#proile-specific config:dev
+spring:
+  config:
+    activate:
+      on-profile: dev
+server:
+  port: 8081
+di:
+  name: dev
+
+---
+#proile-specific config:prod
+spring:
+  config:
+    activate:
+      on-profile: prod
+server:
+  port: 8082
+di:
+  name: prod
